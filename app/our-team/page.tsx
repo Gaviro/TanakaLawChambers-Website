@@ -9,9 +9,9 @@ export const metadata: Metadata = {
 
 export default function TeamPage() {
   const team = getTeam();
-  const leadership = team.filter((member) => ['Managing Partner', 'Senior Partner', 'Associate Partner'].includes(member.role));
+  const leadership = team.filter((member) => ['Founder and Senior Partner', 'Managing Partner - Administration', 'Practice Management Partner', 'Associate Partner'].includes(member.role));
   const legalTeam = team.filter((member) => ['Associate Attorney', 'Associate', 'Legal Associate'].includes(member.role));
-  const support = team.filter((member) => member.role === 'Administrator');
+  const support = team.filter((member) => ['Accounts Officer', 'Administrator'].includes(member.role));
   const interns = team.filter((member) => member.role.includes('Intern'));
 
   const renderGroup = (title: string, members: typeof team) =>
